@@ -1,0 +1,150 @@
+/* ======================================================
+   GETWELLNESS ADMIN LOGIN — WHITE & GREEN THEME
+   ====================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #f6fdf8, #e9f7ee);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ------------------------------------------------------
+   LOGIN CARD
+------------------------------------------------------- */
+.login-container {
+    width: 100%;
+    max-width: 380px;
+    background: #ffffff;
+    padding: 36px 32px;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    animation: fadeUp 0.45s ease;
+}
+
+/* Logo / Title */
+.login-logo {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.login-logo h1 {
+    color: #16a34a; /* GetWellness Green */
+    font-size: 1.9rem;
+    font-weight: 700;
+}
+
+/* Subtitle */
+.login-subtitle {
+    text-align: center;
+    color: #64748b;
+    font-size: 0.95rem;
+    margin-bottom: 26px;
+}
+
+/* ------------------------------------------------------
+   FORM ELEMENTS
+------------------------------------------------------- */
+.login-form label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    color: #374151;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 0.95rem;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+.login-form input:focus {
+    outline: none;
+    border-color: #16a34a;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+}
+
+/* ------------------------------------------------------
+   BUTTON
+------------------------------------------------------- */
+.login-btn {
+    width: 100%;
+    background: #16a34a;
+    color: #ffffff;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.25s, transform 0.15s;
+}
+
+.login-btn:hover {
+    background: #15803d;
+    transform: translateY(-1px);
+}
+
+/* ------------------------------------------------------
+   ERROR MESSAGE
+------------------------------------------------------- */
+.login-error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* ------------------------------------------------------
+   FOOTER
+------------------------------------------------------- */
+.login-footer {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+/* ------------------------------------------------------
+   ANIMATION
+------------------------------------------------------- */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ------------------------------------------------------
+   MOBILE
+------------------------------------------------------- */
+@media (max-width: 420px) {
+    .login-container {
+        padding: 28px 22px;
+        border-radius: 10px;
+    }
+
+    .login-logo h1 {
+        font-size: 1.6rem;
+    }
+}

@@ -1,0 +1,220 @@
+/* =========================================================
+   PRODUCTS PAGE — FINAL PRODUCTION VERSION
+========================================================= */
+
+/* Page header */
+.page-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.page-actions {
+  margin-bottom: 18px;
+}
+
+/* Primary button */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--primary);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* Table wrapper */
+.table-card {
+  padding: 0;
+  overflow-x: auto;
+  border-radius: 14px;
+}
+
+/* =========================================================
+   TABLE STRUCTURE — FIXED ALIGNMENT
+========================================================= */
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Table Head */
+.data-table thead th {
+  background: var(--bg);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 14px 16px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+/* IMPORTANT:
+   Border is applied on ROW, not CELL */
+.data-table tbody tr {
+  border-bottom: 1px solid var(--border);
+}
+
+.data-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+/* Table cells */
+.data-table td {
+  padding: 14px 16px;
+  vertical-align: middle;
+  border-bottom: none;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   PRODUCT CELL
+========================================================= */
+
+.product-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+}
+
+.product-thumb {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--bg);
+  flex-shrink: 0;
+}
+
+.product-cell strong {
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: normal;
+}
+
+/* =========================================================
+   PRICE
+========================================================= */
+
+.price {
+  font-weight: 600;
+}
+
+/* =========================================================
+   STOCK BADGES (COLOR LEVELS)
+========================================================= */
+
+.stock-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 42px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+/* Low stock */
+.stock-low {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Medium stock */
+.stock-medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* Good stock */
+.stock-good {
+  background: #dcfce7;
+  color: #065f46;
+}
+
+/* =========================================================
+   STATUS BADGES
+========================================================= */
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.status.active {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.status.inactive {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* =========================================================
+   ACTION BUTTONS
+========================================================= */
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.icon-btn:hover {
+  background: var(--bg);
+}
+
+.icon-btn.delete {
+  color: #dc2626;
+  border-color: #fecaca;
+}
+
+.icon-btn.delete:hover {
+  background: #fee2e2;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+  .data-table th,
+  .data-table td {
+    padding: 12px;
+  }
+
+  .product-cell strong {
+    font-size: 0.9rem;
+  }
+}

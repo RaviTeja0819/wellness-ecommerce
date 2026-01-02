@@ -1,0 +1,145 @@
+/* ============================================= */
+/* == ELEGANT LEGAL PAGES (PRIVACY, DISCLAIMER) == */
+/* ============================================= */
+
+/* --- 1. New Page Hero --- */
+.legal-hero {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #f0f8ff, #f5f5ff); /* Blueish-purple gradient */
+    text-align: center;
+}
+.legal-hero .hero-icon {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 60px; height: 60px; background-color: var(--color-light);
+    color: #8a98ff; /* A softer blue for the icon */
+    border-radius: 50%;
+    font-size: 1.8rem; margin-bottom: 1.5rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.legal-hero h1 {
+    font-family: 'Georgia', serif;
+    font-size: 3rem;
+    color: var(--color-dark);
+    margin-bottom: 1rem;
+}
+.legal-hero p {
+    font-size: 1.1rem;
+    max-width: 550px;
+    margin: 0 auto;
+    color: #555;
+}
+.legal-hero .last-updated {
+    display: block;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* --- 2. Main Content Area & Cards --- */
+.legal-content-section {
+    padding: 80px 0;
+    background-color: #f8f9fa;
+}
+
+.legal-card {
+    background-color: var(--color-light);
+    max-width: 850px;
+    margin: 0 auto 30px auto;
+    padding: 40px;
+    border-radius: 16px;
+    border: 1px solid #eef0f3;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    position: relative;
+    overflow: hidden;
+}
+/* The decorative border on the side */
+.legal-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 6px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--color-primary), #38bdf8);
+}
+
+/* --- 3. Typography within Cards --- */
+.legal-card h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin-bottom: 1.5rem;
+}
+.legal-card h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+.legal-card p,
+.legal-card li {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 1rem;
+}
+.legal-card ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-top: 1rem;
+}
+.legal-card a {
+    color: var(--color-primary);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid var(--color-primary);
+}
+
+/* --- 4. Special Contact Card --- */
+.contact-card {
+    background-color: #e4f9f080; /* Light green transparent */
+    text-align: center;
+}
+.contact-card::before {
+    display: none; /* No side decorator on this card */
+}
+.contact-links {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+.contact-links a {
+    border-bottom: none;
+    font-weight: 600;
+    color: var(--color-dark);
+}
+.contact-links a i {
+    color: var(--color-primary);
+    margin-right: 8px;
+}
+
+/* --- 5. Responsive --- */
+@media (max-width: 768px) {
+    .legal-hero { padding: 60px 0; }
+    .legal-hero h1 { font-size: 2.2rem; }
+    .legal-content-section { padding: 60px 0; }
+    .legal-card { padding: 30px; }
+    .legal-card h2 { font-size: 1.5rem; }
+}
+
+
+@media (max-width: 768px) {
+    /* ... existing rules ... */
+
+    /* Add this new rule */
+    .notice-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+}

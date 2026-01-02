@@ -1,0 +1,87 @@
+.admin-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  padding: 24px 16px;
+}
+
+.sidebar h2 {
+  color: var(--primary);
+  font-size: 1.6rem;
+  margin-bottom: 28px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px 14px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+  transition: background .2s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 28px 32px;
+}
+
+/* TOPBAR */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+/* ICON ALIGNMENT */
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.material-icons-outlined {
+  font-size: 20px;
+}
+
+/* TOPBAR ACTIONS */
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+}
+
+.icon-btn:hover {
+  color: var(--primary);
+}
+
+.admin-user {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+}

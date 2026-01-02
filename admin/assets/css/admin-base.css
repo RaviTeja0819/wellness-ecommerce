@@ -1,0 +1,166 @@
+/* ===============================
+   THEME VARIABLES
+================================ */
+:root {
+  --bg: #f8fafc;
+  --card-bg: #ffffff;
+  --sidebar-bg: #ffffff;
+
+  --text: #1f2937;
+  --muted: #6b7280;
+
+  --primary: #16a34a;
+  --primary-soft: #e8f7ee;
+
+  --border: #e5e7eb;
+  --shadow: 0 12px 30px rgba(0,0,0,0.06);
+}
+
+/* DARK MODE */
+body.dark {
+  --bg: #0f172a;
+  --card-bg: #1e293b;
+  --sidebar-bg: #020617;
+
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+
+  --border: #334155;
+  --shadow: 0 18px 40px rgba(0,0,0,0.45);
+}
+
+/* ===============================
+   RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background .25s, color .25s;
+}
+
+
+/* ===============================
+   ALERT MESSAGES
+================================ */
+
+.alert {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin: 18px 0;
+  border: 1px solid transparent;
+  box-shadow: 0 8px 20px rgba(0,0,0,.06);
+}
+
+.alert-icon {
+  font-size: 28px;
+}
+
+/* Success */
+.alert-success {
+  background: #ecfdf5;
+  border-color: #bbf7d0;
+  color: #065f46;
+}
+
+.alert-success .alert-icon {
+  color: #16a34a;
+}
+
+/* Dark mode support */
+body.dark .alert-success {
+  background: rgba(22,163,74,.12);
+  border-color: rgba(22,163,74,.35);
+  color: #bbf7d0;
+}
+
+/* Content */
+.alert-content strong {
+  display: block;
+  font-size: 0.95rem;
+}
+
+.alert-content p {
+  margin: 2px 0 0;
+  font-size: 0.85rem;
+  opacity: .9;
+}
+
+
+/* =====================================
+   CONFIRM DELETE MODAL
+===================================== */
+.confirm-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+}
+
+.confirm-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+
+.confirm-box {
+  position: relative;
+  background: var(--card-bg);
+  color: var(--text);
+  max-width: 380px;
+  margin: 15vh auto;
+  padding: 28px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+}
+
+.confirm-icon {
+  font-size: 44px;
+  color: #dc2626;
+  margin-bottom: 12px;
+}
+
+.confirm-box h3 {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.confirm-box p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+
+.confirm-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* Danger button */
+.btn-danger {
+  background: #dc2626;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-danger:hover {
+  background: #b91c1c;
+}
+
+.hidden {
+  display: none;
+}

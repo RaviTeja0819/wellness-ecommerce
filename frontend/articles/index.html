@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- CHANGE: SEO-Optimized Title for the main articles page -->
+    <title>Wellness Articles & Health Journal | GetWellness</title>
+    
+    <!-- CHANGE: Added Meta Description for SEO -->
+    <meta name="description" content="Explore our journal of evidence-based articles on nutrition, fitness, mental health, and wellness. Find tips and guides for a healthier, more balanced life.">
+    
+    <!-- CHANGE: Added Canonical URL for this specific page -->
+    <link rel="canonical" href="https://getwellness.in/articles/">
+    
+    <!-- Stylesheets (Unchanged) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
+    <!-- CHANGE: Updated CSS paths to be relative to the new folder structure -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/articles.css">
+
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+      <nav class="navbar">
+
+        <!-- CHANGE: Updated logo link to the root domain "/" -->
+        <a href="/" class="nav-logo">
+          <span class="logo-icon-wrapper">G</span>
+          <span class="logo-text">GetWellness</span>
+        </a>
+
+        <!-- CHANGE: Updated all navigation links to the new slug format -->
+        <ul class="nav-links" id="navLinks">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/articles/" class="nav-link">Articles</a></li>
+          <li><a href="/shop/" class="nav-link">Shop</a></li>
+          <li><a href="/about/" class="nav-link">About Us</a></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li class="cta-item"><a href="/shop/" class="btn btn-primary">Explore Shop</a></li>
+        </ul>
+        
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </nav>
+    </div>
+</header>
+
+   <!-- Journal Hero (Unchanged) -->
+    <section class="journal-hero-immersive">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <h1>Our Journal</h1>
+            <p>Your source for evidence-based wellness, curated products, and a more balanced life.</p>
+        </div>
+    </section>
+
+    <!-- Page Content & Layout (Structure unchanged, ready for JS to populate) -->
+    <main class="page-content-with-sidebar">
+        <div class="container">
+            <div class="page-layout-grid">
+                
+                <div class="main-content-area">
+                    <div id="featured-post-container"></div>
+                    <h2 class="section-heading-alt">All Articles</h2>
+                    <div id="articles-list-container"></div>
+                    <nav class="pagination-wrapper">
+                        <!-- Pagination will be built by articles.js -->
+                    </nav>
+                </div>
+
+                <aside class="sidebar-area">
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Recent Posts</h3>
+                        <div class="recent-posts-list" id="recent-posts-container">
+                            <!-- Recent posts will be built by articles.js -->
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <!-- CHANGE: Updated footer logo link -->
+                <a href="/" class="footer-logo">GetWellness</a>
+                <p>Your trusted partner for evidence-based wellness, curated products, and a more balanced life.</p>
+               <div class="social-links">
+                    <!-- External links unchanged -->
+                    <a href="https://www.facebook.com/getwellness.in/" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/getwellness.in/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.reddit.com/user/Getwellnes/" target="_blank" rel="noopener noreferrer"><i class="fab fa-reddit-alien"></i></a>
+                    <a href="https://substack.com/@getwellnessofficial" target="_blank" rel="noopener noreferrer"><i class="fas fa-envelope"></i></a>
+                    <a href="https://in.pinterest.com/Getwellness01/" target="_blank" rel="noopener noreferrer"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <!-- CHANGE: Updated all footer quick links -->
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/articles/">Journal</a></li>
+                    <li><a href="/shop/">Shop</a></li>
+                    <li><a href="/about/">About Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Support & Legal</h4>
+                <!-- CHANGE: Updated all support links and fixed typo -->
+                <ul>
+                    <li><a href="/contact/">Contact Us</a></li>
+                    <li><a href="/about/">FAQ</a></li>
+                    <li><a href="/privacy/">Privacy Policy</a></li>
+                    <li><a href="/disclaimer/">Disclaimer</a></li> <!-- Typo corrected -->
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Stay Connected</h4>
+                <p>Connect with us on WhatsApp for wellness tips and product updates.</p>
+                <a href="https://wa.link/mfx9ci" target="_blank" class="btn btn-primary whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i> Connect on WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 GetWellness. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <!-- CHANGE: Updated bottom links and fixed typo -->
+                <a href="/privacy/">Privacy</a>
+                <a href="/disclaimer/">Disclaimer</a> <!-- Typo corrected -->
+                <a href="/contact/">Contact</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/counterup2@2.0.2/dist/index.min.js"></script>
+    
+    <!-- CHANGE: Updated script paths to be relative to the new folder structure -->
+    <script src="../js/data.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/articles.js"></script>
+</body>
+</html>

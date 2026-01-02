@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- CHANGE: SEO-Optimized Title for the Shop page -->
+    <title>Shop Curated Wellness Products | GetWellness</title>
+    
+    <!-- CHANGE: Added Meta Description for SEO -->
+    <meta name="description" content="Browse and enquire about our curated collection of wellness products. Each item is hand-selected and reviewed by our team of experts to support your health journey.">
+    
+    <!-- CHANGE: Added Canonical URL for this specific page -->
+    <link rel="canonical" href="https://getwellness.in/shop/">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
+    <!-- CHANGE: Updated CSS paths to be relative to the new folder structure -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/shop.css">
+
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+      <nav class="navbar">
+
+        <!-- CHANGE: Updated logo link to the root domain "/" -->
+        <a href="/" class="nav-logo">
+          <span class="logo-icon-wrapper">G</span>
+          <span class="logo-text">GetWellness</span>
+        </a>
+
+        <!-- CHANGE: Updated all navigation links to the new slug format -->
+        <ul class="nav-links" id="navLinks">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/articles/" class="nav-link">Articles</a></li>
+          <li><a href="/shop/" class="nav-link">Shop</a></li>
+          <li><a href="/about/" class="nav-link">About Us</a></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li class="cta-item"><a href="/shop/" class="btn btn-primary">Explore Shop</a></li>
+        </ul>
+        
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </nav>
+    </div>
+</header>
+
+<main>
+    <section class="shop-hero">
+        <div class="container">
+            <div class="shop-hero-icon"><i class="fas fa-shopping-bag"></i></div>
+            <h1>Shop Our Curated Collection</h1>
+            <p>Products carefully selected to enhance your well-being. We've tested hundreds of products to bring you only the best in each category.</p>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-title">
+                <h2>A Simpler Way to Shop</h2>
+                <p>We've streamlined the shopping experience to ensure you get exactly what you need with personalized guidance.</p>
+            </div>
+            <div class="how-it-works-grid">
+                <div class="how-it-works-card">
+                    <div class="step-icon-wrapper"><i class="fas fa-search"></i><span class="step-number">1</span></div>
+                    <h3>Browse Products</h3><p>Explore our selection of premium wellness products curated by our experts.</p>
+                    <div class="card-underline"></div>
+                </div>
+                <div class="how-it-works-card">
+                    <div class="step-icon-wrapper"><i class="fab fa-whatsapp"></i><span class="step-number">2</span></div>
+                    <h3>Enquire via WhatsApp</h3><p>Click the enquiry button on any product you're interested in for personalized assistance.</p>
+                    <div class="card-underline"></div>
+                </div>
+                <div class="how-it-works-card">
+                    <div class="step-icon-wrapper"><i class="fas fa-box-open"></i><span class="step-number">3</span></div>
+                    <h3>We'll Assist You</h3><p>We'll personally guide you with your questions and through the ordering process.</p>
+                    <div class="card-underline"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section class="product-grid-section">
+        <div class="container">
+            <div class="product-grid" id="product-grid-container">
+                <!-- Product cards will be generated here by shop.js -->
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <!-- CHANGE: Updated footer logo link -->
+                <a href="/" class="footer-logo">GetWellness</a>
+                <p>Your trusted partner for evidence-based wellness, curated products, and a more balanced life.</p>
+               <div class="social-links">
+                    <a href="https://www.facebook.com/getwellness.in/" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/getwellness.in/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.reddit.com/user/Getwellnes/" target="_blank" rel="noopener noreferrer"><i class="fab fa-reddit-alien"></i></a>
+                    <a href="https://substack.com/@getwellnessofficial" target="_blank" rel="noopener noreferrer"><i class="fas fa-envelope"></i></a>
+                    <a href="https://in.pinterest.com/Getwellness01/" target="_blank" rel="noopener noreferrer"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <!-- CHANGE: Updated all footer quick links -->
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/articles/">Journal</a></li>
+                    <li><a href="/shop/">Shop</a></li>
+                    <li><a href="/about/">About Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Support & Legal</h4>
+                <!-- CHANGE: Updated all support links and fixed typo -->
+                <ul>
+                    <li><a href="/contact/">Contact Us</a></li>
+                    <li><a href="/about/">FAQ</a></li>
+                    <li><a href="/privacy/">Privacy Policy</a></li>
+                    <li><a href="/disclaimer/">Disclaimer</a></li> <!-- Typo corrected -->
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Stay Connected</h4>
+                <p>Connect with us on WhatsApp for wellness tips and product updates.</p>
+                <a href="https://wa.link/mfx9ci" target="_blank" class="btn btn-primary whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i> Connect on WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 GetWellness. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <!-- CHANGE: Updated bottom links and fixed typo -->
+                <a href="/privacy/">Privacy</a>
+                <a href="/disclaimer/">Disclaimer</a> <!-- Typo corrected -->
+                <a href="/contact/">Contact</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/counterup2@2.0.2/dist/index.min.js"></script>
+    <!-- CHANGE: Updated script paths to be relative to the new folder structure -->
+    <script src="../js/data.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/shop.js"></script>
+
+</body>
+</html>
